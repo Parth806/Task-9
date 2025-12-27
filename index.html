@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelExplorer - Discover Your Next Adventure</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>🌍 TravelExplorer</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#overview" class="nav-link active">Overview</a></li>
+                <li><a href="#destinations" class="nav-link">Destinations</a></li>
+                <li><a href="#weather" class="nav-link">Weather</a></li>
+                <li><a href="#activities" class="nav-link">Activities</a></li>
+                <li><a href="#analytics" class="nav-link">Analytics</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-section" id="overview">
+        <div class="hero-content">
+            <h2 class="hero-title">Explore the World</h2>
+            <p class="hero-subtitle">Discover amazing destinations with real-time information</p>
+            <button class="cta-button" id="loadContentBtn">Load Latest Destinations</button>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="main-container">
+        <!-- Destinations Section -->
+        <section class="section" id="destinations">
+            <div class="section-header">
+                <h2>Popular Destinations</h2>
+                <p>Explore trending travel spots around the world</p>
+            </div>
+            <div class="loading-spinner" id="destinationsLoader">
+                <div class="spinner"></div>
+                <p>Loading destinations...</p>
+            </div>
+            <div class="destinations-grid" id="destinationsGrid"></div>
+            <div class="error-message" id="destinationsError"></div>
+        </section>
+
+        <!-- Weather Section -->
+        <section class="section" id="weather">
+            <div class="section-header">
+                <h2>Weather Information</h2>
+                <p>Current weather conditions for popular destinations</p>
+            </div>
+            <div class="loading-spinner" id="weatherLoader">
+                <div class="spinner"></div>
+                <p>Fetching weather data...</p>
+            </div>
+            <div class="weather-grid" id="weatherGrid"></div>
+            <div class="error-message" id="weatherError"></div>
+        </section>
+
+        <!-- Activities Section -->
+        <section class="section" id="activities">
+            <div class="section-header">
+                <h2>Activities & Experiences</h2>
+                <p>Discover exciting things to do at your destination</p>
+            </div>
+            <div class="loading-spinner" id="activitiesLoader">
+                <div class="spinner"></div>
+                <p>Loading activities...</p>
+            </div>
+            <div class="activities-container" id="activitiesContainer"></div>
+            <div class="error-message" id="activitiesError"></div>
+        </section>
+
+        <!-- Analytics Section -->
+        <section class="section" id="analytics">
+            <div class="section-header">
+                <h2>Travel Analytics</h2>
+                <p>Real-time statistics and insights</p>
+            </div>
+            <div class="analytics-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">📍</div>
+                    <h3 class="stat-value" id="totalDestinations">0</h3>
+                    <p class="stat-label">Destinations Loaded</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🌤️</div>
+                    <h3 class="stat-value" id="weatherUpdates">0</h3>
+                    <p class="stat-label">Weather Updates</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🎯</div>
+                    <h3 class="stat-value" id="totalActivities">0</h3>
+                    <p class="stat-label">Activities Available</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">⚡</div>
+                    <h3 class="stat-value" id="apiResponseTime">0ms</h3>
+                    <p class="stat-label">Avg Response Time</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 TravelExplorer. Demonstrating Async API Calls & CSS calc() Functions</p>
+            <p class="tech-stack">Built with: Async/Await • Promises • Fetch API • CSS calc()</p>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <span class="toast-message" id="toastMessage"></span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
